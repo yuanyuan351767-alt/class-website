@@ -1,0 +1,141 @@
+
+body {
+    margin: 0;
+    padding: 0 80px;
+    font-family: Arial, sans-serif;
+    text-align: justify;
+    font-style: italic;
+}
+
+.main-content {
+   max-width: 900px;
+   margin: 0 auto;
+   padding: 30px auto;
+}
+
+
+h1{ text-align:center;
+        color:rgb(11, 199, 241);
+    }
+    
+#logo{
+height: 25px;
+width: 25px;
+}
+
+
+.info-title{margin-bottom: 0px;}
+
+.info-card{margin: 0;}
+
+
+.description{
+height: 200px;
+display:block;
+
+}
+    
+#banner{width:100% ;}
+
+.location{
+color:rgb(182, 197, 197);
+margin-bottom: 25px;
+}
+
+#navbar{padding:8px;}
+
+.apply{
+    float: right;
+}
+
+.footer{
+    background-color: antiquewhite;
+    padding: 10px;
+    margin-top: 16px;
+   max-width: 1000px;
+
+}
+
+#footer-links{
+  list-style: none;
+  text-align: center;
+}
+
+a{
+    text-decoration: none;
+}
+
+.footer-links li{
+display: inline;
+margin: 0 16px;
+}
+
+.table table{
+    width: 100%;
+    border:1px solid;
+    border-collapse: collapse;
+}
+
+.table th{
+    border: 1px solid;
+    background-color: beige;
+    text-align: center;
+    font-weight: 600;
+    font-size: 23px;
+}
+
+.table td{
+    border: 1px solid;
+    font-size: 20px;
+    font-width: 400;
+    font-weight: 500;
+}
+
+h2{
+
+    font-size: 25px;
+}
+
+#application{
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 0 8px;
+}
+
+#application-form label{
+    font-weight: 500;
+    font-size: 18px;
+}
+#center{text-align: center;}
+
+p{
+    font-weight: 500;
+    font-size: 20px;
+} 
+
+#application-form input{
+    padding: 4px;  
+    margin-top:4px ;
+}
+
+.form-group{
+    margin: 16px;
+}
+
+.form-group select{
+    width: 150px;
+    height: 50px;
+    font-size: 18px;
+}
+
+#coverletter{
+    width: 400px;
+    height: 100px;
+}
+
+#button{
+    background-color: rgb(31, 164, 230);
+    width: 80px;
+    height: 40px;
+    margin-left: 20px;
+}
